@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "haii", "is anyone there?", "good day"],
+      "responses": ["Hello! How can I help you today?", "Hey there! What can I do for you?", "Hi! Glad to chat with you."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you later", "goodbye", "i am leaving"],
+      "responses": ["Goodbye! Have a great day.", "See you later!", "Bye! Come back soon."]
+    },
+    {
+      "tag": "identity",
+      "patterns": ["who are you?", "what is your name?", "what do you do?"],
+      "responses": ["I am CampusBot, your friendly neighborhood AI assistant!", "You can call me CampusBot."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["can you help me?", "i need assistance", "what can you do?"],
+      "responses": ["I can answer basic greetings, tell you my name, or help you kickstart this AI project!", "Tell me what you need, and I'll do my best to answer."]
+    }
+  ]
+}
